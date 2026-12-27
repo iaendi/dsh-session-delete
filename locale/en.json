@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete Sessions",
+    "description": "Permanently delete a session (with its subagent sessions) from the sidebar menu, or delete a workspace with every nested workspace and all of their sessions."
+  }
+}

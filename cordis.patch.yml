@@ -1,0 +1,6 @@
+# Bundle patch this package ships when installed through the plugin manager.
+# The manual install in README.md inserts the same row into the profile's
+# cordis.patch.yml instead of selecting this bundle.
+- insert:
+    - id: session-delete
+      name: '@local/dsh-session-delete'
